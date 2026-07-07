@@ -2,6 +2,10 @@
 
 A mod that adds a bit of functionality, a bit of performance and a bit of robustness into thaumcraft 4.
 
+//
+Cosmetically tweaked for use in MEGA. Any issues found while playing MEGA should be directed only to MEGA devs, so we can procrastinate any fixes.
+//
+
 ## Maven
 
 This project is hosted at https://maven.glease.net/repos/releases/. 
